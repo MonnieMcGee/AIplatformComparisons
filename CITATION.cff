@@ -11,12 +11,11 @@ authors:
   - family-names: "Langston Smith"
     given-names: "Mateo"
     affiliation: "Southern Methodist University"
- - family-names: "Cabrera"
+  - family-names: "Cabrera"
     given-names: "Julian"
     affiliation: "Southern Methodist University"
 repository-code: "https://github.com/MonnieMcGee/AIplatformComparisons"
 url: "https://github.com/MonnieMcGee/AIplatformComparisons"
-doi: "10.5281/zenodo.v2.1-jsm2026-revision"
 version: "2.1"
 date-released: "2026-12-08"
 license: MIT
