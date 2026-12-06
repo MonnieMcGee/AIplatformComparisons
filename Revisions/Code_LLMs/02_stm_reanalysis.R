@@ -50,7 +50,6 @@ seed_main       <- 2026
 
 corpus_file <- file.path(output_dir, paste0("corpus_original_", item_set, ".csv"))
 suffix      <- paste0(if (remove_persona) "_nopersona" else "", if (remove_latex) "_nolatex" else "", run_tag)
-out_dir     <- file.path(output_dir, paste0("stm_", item_set, suffix))
 dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
 
 # -----------------------------------------------------------------------------
@@ -348,11 +347,11 @@ short_label <- setNames(labels$Short, labels$Topic)
 #    otherwise the code below falls back to topic-number order.
 # -----------------------------------------------------------------------------
 content_groups <- list(
-  "Descriptive statistics and graphs"      = c("Shape", "Routes", "Freq table", "Scatter"),
-  "Probability and sampling distributions" = c("Z calc", "Simulation", "Samp var"),
-  "Study design and sampling"              = c("Samp/Bias", "Param/Design", "Causal/Exp"),
-  "Statistical inference"                  = c("Hyp tests", "P/CI"),
-  "Association, risk and regression"       = c("Regression", "Seatbelt")
+  "Descriptive statistics and graphs"      = c("Desc Stats", "Histogram", "Freq table", "Scatter"),
+  "Probability and sampling distributions" = c("Z-scores", "Simulation", "Proportions"),
+  "Study design and sampling"              = c("Samp/Bias", "Definitions", "Validity"),
+  "Statistical inference"                  = c("Error Types", "Inference"),
+  "Association, risk and regression"       = c("Regression", "Risk")
 )
 content_order <- unlist(content_groups, use.names = FALSE)
 
