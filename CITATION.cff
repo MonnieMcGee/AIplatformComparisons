@@ -36,6 +36,10 @@ preferred-citation:
   authors:
     - family-names: "McGee"
       given-names: "Monnie"
+    - family-names: "Langston Smith"
+      given-names: "Mateo"
+    - family-names: "Cabrera"
+      given-names: "Julian"
   title: "Beyond Accuracy: A Multidimensional Evaluation of Statistical Reasoning in Large Language Models"
   journal: "Stat"
   year: 2026
