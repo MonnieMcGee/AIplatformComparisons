@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them using the metadata below."
+title: "AIplatformComparisons: code and results for evaluating statistical reasoning in large language models"
+type: software
+authors:
+  - family-names: "McGee"
+    given-names: "Monnie"
+    affiliation: "Southern Methodist University"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+  # Add co-authors here, one block each, in the same format.
+repository-code: "https://github.com/MonnieMcGee/AIplatformComparisons"
+url: "https://github.com/MonnieMcGee/AIplatformComparisons"
+doi: "10.5281/zenodo.XXXXXXX"
+version: "1.0"
+date-released: "2026-12-08"
+license: MIT
+keywords:
+  - large language models
+  - statistical reasoning
+  - structural topic model
+  - text similarity
+  - CAOS
+abstract: >-
+  R code and saved results for the studies of how large language models
+  answer and explain introductory statistics multiple-choice items: scoring
+  and accuracy inference, TF-IDF similarity, structural topic models, and a
+  rerun of six models on corrected items. Exam items and raw model responses
+  are not redistributed in the revised analysis folder.
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "McGee"
+      given-names: "Monnie"
+  title: "Beyond Accuracy: A Multidimensional Evaluation of Statistical Reasoning in Large Language Models"
+  journal: "Stat"
+  year: 2026
+  notes: "Under revision. Update with volume, pages and DOI when published."
