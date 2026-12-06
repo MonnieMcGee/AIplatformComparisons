@@ -1,0 +1,211 @@
+Model,Topic,Deviation,Topic_Num,Topic_Label
+claude-3-7-sonnet,Topic_1,-0.004043706502175771,1,1. Causal/Exp
+claude-3-7-sonnet,Topic_2,-0.0019203961768921726,2,2. Routes
+claude-3-7-sonnet,Topic_3,0.009195253598245494,3,3. Z calc
+claude-3-7-sonnet,Topic_4,0.002097672899956518,4,4. Hyp tests
+claude-3-7-sonnet,Topic_5,0.005666013764709933,5,5. Freq table
+claude-3-7-sonnet,Topic_6,-0.005287291411935129,6,6. Simulation
+claude-3-7-sonnet,Topic_7,9.828357664320895e-4,7,7. Param/Design
+claude-3-7-sonnet,Topic_8,-0.01497073342096166,8,8. Samp var
+claude-3-7-sonnet,Topic_9,0.004715193508156284,9,9. Samp/Bias
+claude-3-7-sonnet,Topic_10,6.217717885657364e-4,10,10. Shape
+claude-3-7-sonnet,Topic_11,-5.575300692535982e-4,11,11. Seatbelt
+claude-3-7-sonnet,Topic_12,0.0020829221621126402,12,12. Scatter
+claude-3-7-sonnet,Topic_13,0.0014265172723493713,13,13. P/CI
+claude-3-7-sonnet,Topic_14,-8.523179309689433e-6,14,14. Regression
+claude-sonnet-4,Topic_1,-0.0016458425448742718,1,1. Causal/Exp
+claude-sonnet-4,Topic_2,-9.447231457431479e-4,2,2. Routes
+claude-sonnet-4,Topic_3,0.009840763460989149,3,3. Z calc
+claude-sonnet-4,Topic_4,0.0031761485847123737,4,4. Hyp tests
+claude-sonnet-4,Topic_5,0.0054916985097910945,5,5. Freq table
+claude-sonnet-4,Topic_6,-0.0041976095871865265,6,6. Simulation
+claude-sonnet-4,Topic_7,-0.005182708717403724,7,7. Param/Design
+claude-sonnet-4,Topic_8,-0.001888014763512626,8,8. Samp var
+claude-sonnet-4,Topic_9,0.0015000842283157372,9,9. Samp/Bias
+claude-sonnet-4,Topic_10,0.0011044993871791033,10,10. Shape
+claude-sonnet-4,Topic_11,0.0011857025512480724,11,11. Seatbelt
+claude-sonnet-4,Topic_12,0.001602200511494183,12,12. Scatter
+claude-sonnet-4,Topic_13,-0.003898725991754426,13,13. P/CI
+claude-sonnet-4,Topic_14,-0.006143472483255057,14,14. Regression
+claude-sonnet-4-6,Topic_1,0.010421751002708802,1,1. Causal/Exp
+claude-sonnet-4-6,Topic_2,-0.0012030010634058045,2,2. Routes
+claude-sonnet-4-6,Topic_3,0.004335381503817166,3,3. Z calc
+claude-sonnet-4-6,Topic_4,0.0011373981529996888,4,4. Hyp tests
+claude-sonnet-4-6,Topic_5,1.0250439428653752e-4,5,5. Freq table
+claude-sonnet-4-6,Topic_6,-6.517779683265448e-4,6,6. Simulation
+claude-sonnet-4-6,Topic_7,-7.534589401761573e-4,7,7. Param/Design
+claude-sonnet-4-6,Topic_8,-0.011322230753455977,8,8. Samp var
+claude-sonnet-4-6,Topic_9,-4.1578424272769844e-4,9,9. Samp/Bias
+claude-sonnet-4-6,Topic_10,0.007406315244522014,10,10. Shape
+claude-sonnet-4-6,Topic_11,-3.0582860215881604e-4,11,11. Seatbelt
+claude-sonnet-4-6,Topic_12,0.0012143410101451608,12,12. Scatter
+claude-sonnet-4-6,Topic_13,-0.0036816903337920834,13,13. P/CI
+claude-sonnet-4-6,Topic_14,-0.006283919404436262,14,14. Regression
+gemini-2.0-flash-lite,Topic_1,3.6668007800219875e-4,1,1. Causal/Exp
+gemini-2.0-flash-lite,Topic_2,-0.0011287969568661942,2,2. Routes
+gemini-2.0-flash-lite,Topic_3,0.007282640370806736,3,3. Z calc
+gemini-2.0-flash-lite,Topic_4,0.0050278992051761015,4,4. Hyp tests
+gemini-2.0-flash-lite,Topic_5,0.002522550668559092,5,5. Freq table
+gemini-2.0-flash-lite,Topic_6,-0.004805489173764712,6,6. Simulation
+gemini-2.0-flash-lite,Topic_7,-0.01780463056831988,7,7. Param/Design
+gemini-2.0-flash-lite,Topic_8,9.369097135590445e-4,8,8. Samp var
+gemini-2.0-flash-lite,Topic_9,0.004500034787357345,9,9. Samp/Bias
+gemini-2.0-flash-lite,Topic_10,-0.003246523285291543,10,10. Shape
+gemini-2.0-flash-lite,Topic_11,5.270699738332711e-4,11,11. Seatbelt
+gemini-2.0-flash-lite,Topic_12,0.0035279253632811837,12,12. Scatter
+gemini-2.0-flash-lite,Topic_13,0.0029214336924467026,13,13. P/CI
+gemini-2.0-flash-lite,Topic_14,-6.277038687794762e-4,14,14. Regression
+gemini-2.5-flash-lite,Topic_1,-0.0023230239345143127,1,1. Causal/Exp
+gemini-2.5-flash-lite,Topic_2,0.0029234766921291204,2,2. Routes
+gemini-2.5-flash-lite,Topic_3,0.005085758769128787,3,3. Z calc
+gemini-2.5-flash-lite,Topic_4,0.0018304389284376297,4,4. Hyp tests
+gemini-2.5-flash-lite,Topic_5,0.0042496789252088165,5,5. Freq table
+gemini-2.5-flash-lite,Topic_6,-1.687334549856637e-4,6,6. Simulation
+gemini-2.5-flash-lite,Topic_7,-0.006203891965350189,7,7. Param/Design
+gemini-2.5-flash-lite,Topic_8,-0.003024088896172475,8,8. Samp var
+gemini-2.5-flash-lite,Topic_9,0.0014694759293131239,9,9. Samp/Bias
+gemini-2.5-flash-lite,Topic_10,-0.0023856296812905563,10,10. Shape
+gemini-2.5-flash-lite,Topic_11,1.785918933887622e-4,11,11. Seatbelt
+gemini-2.5-flash-lite,Topic_12,9.108658187973215e-4,12,12. Scatter
+gemini-2.5-flash-lite,Topic_13,8.661810130480908e-4,13,13. P/CI
+gemini-2.5-flash-lite,Topic_14,-0.0034091000371385296,14,14. Regression
+gemini-3.1-flash-lite-preview,Topic_1,-0.012679308067973467,1,1. Causal/Exp
+gemini-3.1-flash-lite-preview,Topic_2,7.145286870021108e-4,2,2. Routes
+gemini-3.1-flash-lite-preview,Topic_3,0.005397153906735221,3,3. Z calc
+gemini-3.1-flash-lite-preview,Topic_4,-0.004571073047207672,4,4. Hyp tests
+gemini-3.1-flash-lite-preview,Topic_5,0.0026212139758516315,5,5. Freq table
+gemini-3.1-flash-lite-preview,Topic_6,-0.0026725669001049983,6,6. Simulation
+gemini-3.1-flash-lite-preview,Topic_7,0.004741429785683643,7,7. Param/Design
+gemini-3.1-flash-lite-preview,Topic_8,0.003863576593467008,8,8. Samp var
+gemini-3.1-flash-lite-preview,Topic_9,-0.004072150849236779,9,9. Samp/Bias
+gemini-3.1-flash-lite-preview,Topic_10,-0.0026123760185184945,10,10. Shape
+gemini-3.1-flash-lite-preview,Topic_11,3.222500885217874e-4,11,11. Seatbelt
+gemini-3.1-flash-lite-preview,Topic_12,-0.009003491851767029,12,12. Scatter
+gemini-3.1-flash-lite-preview,Topic_13,0.012235853723795187,13,13. P/CI
+gemini-3.1-flash-lite-preview,Topic_14,0.005714959973751813,14,14. Regression
+gpt-4o,Topic_1,-0.0069197127559587025,1,1. Causal/Exp
+gpt-4o,Topic_2,0.0015367504697763813,2,2. Routes
+gpt-4o,Topic_3,0.009794816941587979,3,3. Z calc
+gpt-4o,Topic_4,0.007206222534831715,4,4. Hyp tests
+gpt-4o,Topic_5,0.008653787599550433,5,5. Freq table
+gpt-4o,Topic_6,-0.005646187412928314,6,6. Simulation
+gpt-4o,Topic_7,-0.009201330417555097,7,7. Param/Design
+gpt-4o,Topic_8,-0.0018258623563942684,8,8. Samp var
+gpt-4o,Topic_9,0.004275465493766478,9,9. Samp/Bias
+gpt-4o,Topic_10,-0.006282054499075041,10,10. Shape
+gpt-4o,Topic_11,3.868860738590028e-5,11,11. Seatbelt
+gpt-4o,Topic_12,4.4624515712683873e-4,12,12. Scatter
+gpt-4o,Topic_13,-0.007406397418394321,13,13. P/CI
+gpt-4o,Topic_14,0.005329568056280014,14,14. Regression
+gpt-5,Topic_1,0.02346025323980314,1,1. Causal/Exp
+gpt-5,Topic_2,0.005904165179598954,2,2. Routes
+gpt-5,Topic_3,-0.037290135186110546,3,3. Z calc
+gpt-5,Topic_4,0.0058464969953122906,4,4. Hyp tests
+gpt-5,Topic_5,-0.021458538571471418,5,5. Freq table
+gpt-5,Topic_6,0.0031035636319268938,6,6. Simulation
+gpt-5,Topic_7,0.0047110013491619505,7,7. Param/Design
+gpt-5,Topic_8,0.005465175015645494,8,8. Samp var
+gpt-5,Topic_9,0.010544903564868181,9,9. Samp/Bias
+gpt-5,Topic_10,0.0028292098967131873,10,10. Shape
+gpt-5,Topic_11,-8.3202585042858445e-05,11,11. Seatbelt
+gpt-5,Topic_12,0.0017846053494208782,12,12. Scatter
+gpt-5,Topic_13,-0.005131724150138498,13,13. P/CI
+gpt-5,Topic_14,3.142262703123628e-4,14,14. Regression
+gpt-5-4,Topic_1,8.005302615310168e-5,1,1. Causal/Exp
+gpt-5-4,Topic_2,5.240233931735494e-4,2,2. Routes
+gpt-5-4,Topic_3,-0.0023663433365043052,3,3. Z calc
+gpt-5-4,Topic_4,-0.0020961171599900054,4,4. Hyp tests
+gpt-5-4,Topic_5,-0.003149195818610141,5,5. Freq table
+gpt-5-4,Topic_6,-6.543585527091296e-4,6,6. Simulation
+gpt-5-4,Topic_7,2.962463721712772e-4,7,7. Param/Design
+gpt-5-4,Topic_8,0.004640071566155624,8,8. Samp var
+gpt-5-4,Topic_9,0.004066271421135293,9,9. Samp/Bias
+gpt-5-4,Topic_10,-8.684437841944984e-4,10,10. Shape
+gpt-5-4,Topic_11,-3.5749731135263125e-4,11,11. Seatbelt
+gpt-5-4,Topic_12,0.0014781456723893687,12,12. Scatter
+gpt-5-4,Topic_13,-0.0010049234596805042,13,13. P/CI
+gpt-5-4,Topic_14,-5.879320281370332e-4,14,14. Regression
+gpt-5.1,Topic_1,7.134980282620309e-4,1,1. Causal/Exp
+gpt-5.1,Topic_2,1.5683966318734064e-4,2,2. Routes
+gpt-5.1,Topic_3,-0.004489286498353052,3,3. Z calc
+gpt-5.1,Topic_4,-0.004762003160426919,4,4. Hyp tests
+gpt-5.1,Topic_5,0.0021979772385676923,5,5. Freq table
+gpt-5.1,Topic_6,0.0024194171174276367,6,6. Simulation
+gpt-5.1,Topic_7,-0.0034525039330412684,7,7. Param/Design
+gpt-5.1,Topic_8,0.010351773530280392,8,8. Samp var
+gpt-5.1,Topic_9,0.003568954557033688,9,9. Samp/Bias
+gpt-5.1,Topic_10,-6.805934595210058e-4,10,10. Shape
+gpt-5.1,Topic_11,-4.681325127392803e-4,11,11. Seatbelt
+gpt-5.1,Topic_12,5.475262659603178e-4,12,12. Scatter
+gpt-5.1,Topic_13,-0.0013234532014437654,13,13. P/CI
+gpt-5.1,Topic_14,-0.004780013635193838,14,14. Regression
+gpt-5.4-mini,Topic_1,0.008406877408593118,1,1. Causal/Exp
+gpt-5.4-mini,Topic_2,-6.243701222734043e-4,2,2. Routes
+gpt-5.4-mini,Topic_3,-0.005326095881913573,3,3. Z calc
+gpt-5.4-mini,Topic_4,-0.0030653112190873653,4,4. Hyp tests
+gpt-5.4-mini,Topic_5,-0.0067273504667398525,5,5. Freq table
+gpt-5.4-mini,Topic_6,0.0032798995965981994,6,6. Simulation
+gpt-5.4-mini,Topic_7,0.005089324729567789,7,7. Param/Design
+gpt-5.4-mini,Topic_8,0.006092625545166717,8,8. Samp var
+gpt-5.4-mini,Topic_9,-0.0036576193525859305,9,9. Samp/Bias
+gpt-5.4-mini,Topic_10,0.0019276648652749191,10,10. Shape
+gpt-5.4-mini,Topic_11,2.9911611264231506e-4,11,11. Seatbelt
+gpt-5.4-mini,Topic_12,4.235556297706294e-4,12,12. Scatter
+gpt-5.4-mini,Topic_13,-0.0028611116030976633,13,13. P/CI
+gpt-5.4-mini,Topic_14,-0.003257205241915848,14,14. Regression
+gpt-5.4-nano,Topic_1,-9.515776419207646e-4,1,1. Causal/Exp
+gpt-5.4-nano,Topic_2,-0.001258204813416807,2,2. Routes
+gpt-5.4-nano,Topic_3,0.0014341803031160064,3,3. Z calc
+gpt-5.4-nano,Topic_4,-0.005958366992166118,4,4. Hyp tests
+gpt-5.4-nano,Topic_5,-0.00380531383620593,5,5. Freq table
+gpt-5.4-nano,Topic_6,0.009878662769879613,6,6. Simulation
+gpt-5.4-nano,Topic_7,0.0028020796676520186,7,7. Param/Design
+gpt-5.4-nano,Topic_8,0.004951126523779704,8,8. Samp var
+gpt-5.4-nano,Topic_9,-0.007389011161136204,9,9. Samp/Bias
+gpt-5.4-nano,Topic_10,0.0019377821803777495,10,10. Shape
+gpt-5.4-nano,Topic_11,-1.5552785037275223e-4,11,11. Seatbelt
+gpt-5.4-nano,Topic_12,-0.0014356369980057843,12,12. Scatter
+gpt-5.4-nano,Topic_13,-5.004093911180188e-4,13,13. P/CI
+gpt-5.4-nano,Topic_14,4.5021723953740786e-4,14,14. Regression
+grok-2-vision,Topic_1,0.0014510850636521148,1,1. Causal/Exp
+grok-2-vision,Topic_2,-0.0016528222438727948,2,2. Routes
+grok-2-vision,Topic_3,0.007792651546884037,3,3. Z calc
+grok-2-vision,Topic_4,-0.0038281965004416637,4,4. Hyp tests
+grok-2-vision,Topic_5,0.010427865120976026,5,5. Freq table
+grok-2-vision,Topic_6,-0.005179680596576761,6,6. Simulation
+grok-2-vision,Topic_7,-0.004219968654012597,7,7. Param/Design
+grok-2-vision,Topic_8,-0.004995598153962209,8,8. Samp var
+grok-2-vision,Topic_9,-0.0015819065568315666,9,9. Samp/Bias
+grok-2-vision,Topic_10,0.001056587904839799,10,10. Shape
+grok-2-vision,Topic_11,-1.4691877119737983e-4,11,11. Seatbelt
+grok-2-vision,Topic_12,9.809791979319363e-4,12,12. Scatter
+grok-2-vision,Topic_13,0.0040096078203547166,13,13. P/CI
+grok-2-vision,Topic_14,-0.004113685177743533,14,14. Regression
+grok-4-1,Topic_1,-0.004320484277379049,1,1. Causal/Exp
+grok-4-1,Topic_2,-0.0028249284718766822,2,2. Routes
+grok-4-1,Topic_3,0.007760006495413268,3,3. Z calc
+grok-4-1,Topic_4,0.006050037701396832,4,4. Hyp tests
+grok-4-1,Topic_5,-0.014762778507791119,5,5. Freq table
+grok-4-1,Topic_6,3.3352316578546507e-4,6,6. Simulation
+grok-4-1,Topic_7,8.626243151616245e-4,7,7. Param/Design
+grok-4-1,Topic_8,5.370805105360192e-4,8,8. Samp var
+grok-4-1,Topic_9,0.0010773256817469988,9,9. Samp/Bias
+grok-4-1,Topic_10,0.0073479077731086594,10,10. Shape
+grok-4-1,Topic_11,1.898850017699446e-4,11,11. Seatbelt
+grok-4-1,Topic_12,-0.0041768797092309375,12,12. Scatter
+grok-4-1,Topic_13,0.0012328416170459598,13,13. P/CI
+grok-4-1,Topic_14,6.938387043130133e-4,14,14. Regression
+grok-4.3,Topic_1,-0.010694946670230123,1,1. Causal/Exp
+grok-4.3,Topic_2,-1.5914220243090952e-4,2,2. Routes
+grok-4.3,Topic_3,-0.018684548810551857,3,3. Z calc
+grok-4.3,Topic_4,-0.006592718322524225,4,4. Hyp tests
+grok-4.3,Topic_5,0.007437936447372165,5,5. Freq table
+grok-4.3,Topic_6,0.009273832058478149,6,6. Simulation
+grok-4.3,Topic_7,0.023364012462224453,7,7. Param/Design
+grok-4.3,Topic_8,0.001697729805167156,8,8. Samp var
+grok-4.3,Topic_9,-0.01698044437191302,9,9. Samp/Bias
+grok-4.3,Topic_10,-0.008776125938326789,10,10. Shape
+grok-4.3,Topic_11,-5.462132478723819e-4,11,11. Seatbelt
+grok-4.3,Topic_12,5.461842881620571e-4,12,12. Scatter
+grok-4.3,Topic_13,0.003537828171740942,13,13. P/CI
+grok-4.3,Topic_14,0.01657661633070438,14,14. Regression

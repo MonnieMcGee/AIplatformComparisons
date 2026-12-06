@@ -1,0 +1,15 @@
+Topic,N_questions,N_exams,Questions,Label,Short
+1,3,1,CAOS_MC_22; CAOS_MC_23; CAOS_MC_24,Causal conclusion from a significant randomized experiment (herbicide and enzyme),Causal/Exp
+2,1,1,CAOS_MC_18,Comparing means and variability (commute routes),Routes
+3,3,1,ACTM_MC_1; ACTM_MC_8; ACTM_MC_25,"Normal-distribution z-score calculations (ACT, IQ, heights)",Z calc
+4,3,3,ACTM_MC_3; CAOS_MC_40; GE_MC_10,Hypothesis-test logic and error types (circuit),Hyp tests
+5,2,1,ACTM_MC_7; ACTM_MC_22,Mean and SD from a frequency table (children per family),Freq table
+6,2,2,ACTM_MC_24; CAOS_MC_37,Simulation and chance models (guessing and hit rates),Simulation
+7,4,1,ACTM_MC_2; ACTM_MC_4; ACTM_MC_5; ACTM_MC_6,Parameter vs statistic; random assignment and observational studies,Param/Design
+8,3,1,CAOS_MC_16; CAOS_MC_17; CAOS_MC_32,Sampling variability of proportions (candy samples and bag size),Samp var
+9,4,3,ACTM_MC_12; ACTM_MC_13; CAOS_MC_22; GE_MC_15,"Sampling methods and bias types (stratified, convenience, response bias)",Samp/Bias
+10,4,2,ACTM_MC_14; CAOS_MC_33; CAOS_MC_34; CAOS_MC_35,Distribution shape: skew and mean vs median in histograms,Shape
+11,1,1,CAOS_MC_36,Comparing risk across groups (seatbelt and fatal accidents),Seatbelt
+12,2,1,CAOS_MC_20; CAOS_MC_21,"Scatterplots: direction, strength and pattern (anxiety and bone density)",Scatter
+13,5,2,CAOS_MC_19; CAOS_MC_23; GE_MC_9; GE_MC_11; GE_MC_16,Interpreting p-values and confidence intervals,P/CI
+14,3,2,ACTM_MC_15; ACTM_MC_21; CAOS_MC_39,"Regression and correlation: slope, intercept and extrapolation",Regression

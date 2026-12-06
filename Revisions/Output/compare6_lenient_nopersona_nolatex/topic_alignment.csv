@@ -1,0 +1,21 @@
+Direction,Topic,best_corr,matched_topic
+original -> rerun,1,0.8628453407835789,8
+original -> rerun,2,0.5501720023662195,8
+original -> rerun,3,0.896175373953294,3
+original -> rerun,4,0.7612373432028444,1
+original -> rerun,5,0.7276122323616088,9
+original -> rerun,6,0.8258373702511101,7
+original -> rerun,7,0.8238586310091296,8
+original -> rerun,8,0.5709823835155776,3
+original -> rerun,9,0.8598034824584121,2
+original -> rerun,10,0.7566459018832931,5
+rerun -> original,1,0.7612373432028444,4
+rerun -> original,2,0.8598034824584121,9
+rerun -> original,3,0.896175373953294,3
+rerun -> original,4,0.5931092422567806,5
+rerun -> original,5,0.7566459018832931,10
+rerun -> original,6,0.4827845919919835,9
+rerun -> original,7,0.8258373702511101,6
+rerun -> original,8,0.8628453407835789,1
+rerun -> original,9,0.7276122323616088,5
+rerun -> original,10,0.45408018062677574,8

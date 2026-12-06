@@ -1,0 +1,35 @@
+# Data and results: too large for git; deposit on Zenodo instead (see README)
+Data/
+../Data/
+Results1/
+Results2/
+Results2_ZipFiles/
+Images_Old/
+Images_New/
+
+# Sync and system files
+*.nosync
+.*.nosync
+.AU.*
+.DS_Store
+Thumbs.db
+*conflicted copy*
+
+# R session files
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+.Rapp.history
+
+# Secrets: never commit API keys
+.Renviron
+.env
+*.key
+*secret*
+
+# Archives and temporary files
+*.zip
+*.tmp
+~$*
