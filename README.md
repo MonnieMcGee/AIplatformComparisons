@@ -4,7 +4,7 @@ R scripts and results for the revised analyses in the paper (submitted to *Stat*
 
 Short-answer items are not analyzed anywhere in this code.
 
-Release: `<tag / Zenodo DOI to be added>`
+Release: `<tag / [10.5281/zenodo.24884606](https://doi.org/10.5281/zenodo.24884606)>`
 
 ## What is and is not included
 
