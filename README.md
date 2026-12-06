@@ -50,6 +50,8 @@ Scripts are numbered in the order they should be run. Run each in a fresh R sess
 | `00_config.R` | Paths and seed, loaded by every script | | |
 | `01_read_score_explanations.R` | Flags retained items (strict 25, lenient 38 of 73), scores the 15 models, reads the .docx explanations, drops no-response placeholders from the text corpora | `item_status.xlsx`, `CorrectAnswers.xlsx`, `Results1/` | `original_outcomes_long.csv`, `accuracy_behavior_by_model*_{lenient,strict}.csv`, `corpus_original_{lenient,strict}.csv`, `item_counts_by_exam.csv`, `input_md5.csv`, `session_info.txt` |
 | `02_stm_reanalysis.R` | Structural topic model, topic review table, variance decomposition, topic concentration, heatmaps (Figure 1 and the raw prevalence figure) | `corpus_original_<set>.csv` | folder `stm_<set>[_nopersona][_nolatex]/` |
+| `02b_redraw_heatmaps.R` | Redraws the two topic-by-model heatmaps from saved results after `topic_labels.csv` is edited; nothing is refit | `topic_labels.csv`, `topic_by_model_mean.csv`, `topic_by_model_within_question.csv`, `variance_decomposition_by_topic.csv` (primary STM folder) | `figure_topic_prevalence_by_model.pdf`, `figure_topic_prevalence_within_question.pdf` |
+| `02c_variance_table.R` | Writes the variance-decomposition table (question and model R², BH-adjusted p) as a LaTeX fragment | `variance_decomposition_by_topic.csv`, `topic_labels.csv` | `Supp_Table_variance_decomposition.tex` and `.csv` |
 | `03_similarity_reanalysis.R` | TF-IDF cosine similarity, nonmetric MDS, vendor comparison, bootstrap and permutation tests | `corpus_clean_<set>.rds` from 02 | folder `similarity_<set>[...]/` |
 | `03a_run_grid.R` | Runs 02 and 03 for every combination of item set (lenient, strict), persona removal and LaTeX removal (8 runs, K = 14) and collects the key results | `corpus_original_<set>.csv` | `grid_summary.csv`, `grid_vendor_pairs.csv`, and the folders of 02 and 03 |
 | `04_accuracy_paired.R` | Cochran's Q, exact McNemar tests with Holm adjustment (105 pairs), bootstrap rank intervals, mixed-model check | `original_outcomes_long.csv` | folder `accuracy_paired_<set>/` |
@@ -71,6 +73,14 @@ Scripts are numbered in the order they should be run. Run each in a fresh R sess
 |---|---|---|---|
 | `10_topic_concentration_table.R` | Share of each topic that comes from its largest question; questions needed for 80% | `topic_question_concentration.csv`, `topic_labels.csv` (primary STM folder) | `Supp_Table_topic_concentration.csv`, `.tex` |
 
+## Item-level outcomes
+
+`Output/Item_level_outcomes_15_models.xlsx` gives the outcome of every model on every retained item, so that readers can tally results themselves (Supplement).
+
+- **Outcomes sheet:** the 38 items of the primary (lenient) set in rows, identified by exam (CAOS, ACTM, GE = graduate exam) and question number, and the 15 models in columns, ordered as in the accuracy table. Cells are `C` (correct), `I` (incorrect), `NC` (no conclusion) or `NR` (no response, scored incorrect). Counts of each outcome by item and by model, and percent correct, are formulas.
+- **Notes sheet:** the key and scoring conventions.
+- The answer key and the models' answer letters are not included. The workbook was generated from `original_outcomes_long.csv` (script 01), which is not distributed.
+
 ## Settings that reproduce the paper
 
 **Primary STM configuration (15 models).** Lenient item set, persona phrasing and LaTeX markup removed, 14 topics. The defaults in 02 and 03 are `remove_persona <- FALSE` and `remove_latex <- FALSE`, so set them explicitly. In a fresh R session from `Code-LLMs`:
@@ -84,7 +94,9 @@ source("03_similarity_reanalysis.R")     # same item_set, remove_persona, remove
 
 The first run of 02 needs `run_K_search <- TRUE` and `K_final <- NA`; it stops after the K search so you can choose K. Output goes to `Output/stm_lenient_nopersona_nolatex/`.
 
-**Topic labels.** Labels are not produced by code. After the first run, review `topic_review_table.csv`, then save `topic_labels.csv` (columns `Topic`, `Label`, `Short`) in the same folder; a copy is included in `Output/`. Scripts 02 and 10 read it. The heatmaps in 02 order the topics by content and star the topics with a corrected model effect only when the `Short` labels match the primary K = 14 set; for any other run they fall back to topic-number order.
+**Topic labels.** Labels are not produced by code. After the first run, review `topic_review_table.csv`, then save `topic_labels.csv` (columns `Topic`, `Label`, `Short`) in the same folder; a copy is included in `Output/`. Scripts 02 and 10 read it. The heatmaps in 02 order the topics by content and star the topics with a corrected model effect only when the `Short` labels match the primary K = 14 set; for any other run they fall back to topic-number order. 
+
+If you want to modify the topic labels, edit `topic_labels.csv`, then run `02b_redraw_heatmaps.R` to redraw the figures. From a fresh R session, run `02c_variance_table.R` and `10_topic_concentration_table.R` to refresh the tables, without refitting the topic model. `02b` orders the topics by content using topic numbers (the `content_groups` list at the top of the script), so changing the short labels does not change the order. If you refit with a different K, edit `content_groups`.
 
 **Sensitivity analyses.** `03a_run_grid.R` repeats the analysis for the strict item set and with persona phrasing and LaTeX left in. Only the primary run's folders are included here; the other seven runs are summarized in `Output/grid_summary.csv` and `Output/grid_vendor_pairs.csv`, and `03a` regenerates all of them. The strict set is not analyzed beyond this summary.
 
