@@ -1,0 +1,26 @@
+\begin{table}[ht]
+\centering
+\small
+\caption{Variance in topic prevalence explained by question and by model, primary STM (lenient item set, 14 topics). $R^2_{\text{question}}$ is the share of variance in each document's topic proportion explained by the question alone; $\Delta R^2_{\text{model}}$ is the additional share explained by adding LLM identity to the question. The last column gives the Benjamini--Hochberg-adjusted $p$-value of the $F$ test for the model effect given question (14 topics). An asterisk marks adjusted $p<0.05$.}
+\label{tab:variance_decomposition}
+\begin{tabular}{rlccc}
+\toprule
+Topic & Label & $R^2_{\text{question}}$ & $\Delta R^2_{\text{model}}$ & Adjusted $p$ \\
+\midrule
+1 & Validity & 0.961 & 0.0029 & 0.003$^{*}$ \\
+2 & Desc Stats & 0.993 & 0.0002 & 0.489 \\
+3 & Z-scores & 0.961 & 0.0025 & 0.011$^{*}$ \\
+4 & Error Types & 0.992 & 0.0003 & 0.158 \\
+5 & Freq table & 0.949 & 0.0021 & 0.178 \\
+6 & Simulation & 0.986 & 0.0006 & 0.142 \\
+7 & Definitions & 0.982 & 0.0010 & 0.018$^{*}$ \\
+8 & Proportions & 0.967 & 0.0009 & 0.581 \\
+9 & Samp/Bias & 0.984 & 0.0006 & 0.248 \\
+10 & Histograms & 0.992 & 0.0002 & 0.366 \\
+11 & Risk & 1.000 & 0.0000 & 0.701 \\
+12 & Scatter & 0.996 & 0.0002 & 0.092 \\
+13 & Inference & 0.985 & 0.0003 & 0.769 \\
+14 & Regression & 0.992 & 0.0005 & 0.011$^{*}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
