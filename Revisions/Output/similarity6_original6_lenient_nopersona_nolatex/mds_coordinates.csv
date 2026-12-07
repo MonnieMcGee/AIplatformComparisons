@@ -1,0 +1,7 @@
+Dim1,Dim2,Model,Company,Model_short,Solution
+0.002394137463167467,0.17793721290951803,claude-sonnet-4-6,Anthropic,Claude 4.6,nonmetric
+0.10084763756345043,0.2008002997649113,gemini-3.1-flash-lite-preview,Google,Gemini 3.1,nonmetric
+-0.12235636847082326,-0.06309737451055543,gpt-5-4,OpenAI,GPT-5.4,nonmetric
+-0.1619607704756784,-0.042491880006338315,gpt-5.4-mini,OpenAI,GPT-5.4 mini,nonmetric
+-0.17651831360499612,-0.1277374673389821,gpt-5.4-nano,OpenAI,GPT-5.4 nano,nonmetric
+0.3575936775248799,-0.1454107908185537,grok-4.3,xAI,Grok 4.3,nonmetric

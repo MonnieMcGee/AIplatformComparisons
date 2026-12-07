@@ -1,4 +1,4 @@
-# Code for "Beyond Accuracy: A Multidimensional Evaluation of Content and Similarity in Large Language Models"
+# Code for "Beyond Accuracy: A Multidimensional Evaluation of Statistical Content and Similarity in Large Language Models"
 
 R scripts and results for the revised analyses in the paper (submitted to *Stat*): scoring of multiple-choice (MC) answers, accuracy inference, TF-IDF similarity, structural topic models (STM), the rerun of six models on the corrected exam questions, and the tables and figures built from them.
 

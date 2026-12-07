@@ -1,0 +1,16 @@
+Model_A,Model_B,Mean_Similarity,N_pairs
+claude-sonnet-4-6,gemini-3.1-flash-lite-preview,0.6189516008104624,38
+claude-sonnet-4-6,gpt-5-4,0.6154048715045042,38
+claude-sonnet-4-6,gpt-5.4-mini,0.6095279386606108,38
+claude-sonnet-4-6,gpt-5.4-nano,0.5636372492849381,38
+claude-sonnet-4-6,grok-4.3,0.49649659583593553,38
+gemini-3.1-flash-lite-preview,gpt-5-4,0.5846529334543838,38
+gemini-3.1-flash-lite-preview,gpt-5.4-mini,0.5562623154848249,38
+gemini-3.1-flash-lite-preview,gpt-5.4-nano,0.541926410748375,38
+gemini-3.1-flash-lite-preview,grok-4.3,0.5138017329376751,38
+gpt-5-4,gpt-5.4-mini,0.7466215024313833,38
+gpt-5-4,gpt-5.4-nano,0.6588592937709054,38
+gpt-5-4,grok-4.3,0.4958395786088889,38
+gpt-5.4-mini,gpt-5.4-nano,0.6528870097285561,38
+gpt-5.4-mini,grok-4.3,0.4606196924866827,38
+gpt-5.4-nano,grok-4.3,0.4523925030660575,38
