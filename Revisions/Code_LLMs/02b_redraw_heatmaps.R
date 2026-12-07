@@ -53,20 +53,20 @@ axis_label <- function(x) ifelse(x %in% sig_text, paste0(x, "*"), x)
 # ---- model display names and order (top to bottom) ---------------------------
 model_names <- c(
   "gpt-5-4"                       = "GPT-5.4",
-  "gpt-5.4-mini"                  = "GPT-5.4 mini",
-  "gpt-5.4-nano"                  = "GPT-5.4 nano",
+  "gpt-5.4-mini"                  = "GPT-5.4-mini",
+  "gpt-5.4-nano"                  = "GPT-5.4-nano",
   "gpt-5.1"                       = "GPT-5.1",
   "gpt-5"                         = "GPT-5",
   "gpt-4o"                        = "GPT-4o",
   "claude-sonnet-4-6"             = "Claude Sonnet 4.6",
   "claude-sonnet-4"               = "Claude Sonnet 4",
   "claude-3-7-sonnet"             = "Claude 3.7 Sonnet",
-  "gemini-3.1-flash-lite-preview" = "Gemini 3.1 Flash-Lite",
-  "gemini-2.5-flash-lite"         = "Gemini 2.5 Flash-Lite",
-  "gemini-2.0-flash-lite"         = "Gemini 2.0 Flash-Lite",
+  "gemini-3.1-flash-lite-preview" = "Gemini 3.1",
+  "gemini-2.5-flash-lite"         = "Gemini 2.5",
+  "gemini-2.0-flash-lite"         = "Gemini 2.0",
   "grok-4.3"                      = "Grok 4.3",
   "grok-4-1"                      = "Grok 4.1",
-  "grok-2-vision"                 = "Grok 2 Vision"
+  "grok-2-vision"                 = "Grok 2-Vision"
 )
 stopifnot(setequal(names(model_names), unique(mean_df$Model)))
 model_levels <- rev(unname(model_names))   # ggplot draws the first level at the bottom

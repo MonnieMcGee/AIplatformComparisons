@@ -41,12 +41,12 @@ out_dir <- file.path(output_dir, paste0("similarity_", item_set, suffix))
 dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
 
 model_labels <- c(
-  "claude-3-7-sonnet" = "Claude 3.7", "claude-sonnet-4" = "Claude 4",
-  "claude-sonnet-4-6" = "Claude 4.6", "gemini-2.0-flash-lite" = "Gemini 2.0",
+  "claude-3-7-sonnet" = "Claude 3.7 Sonnet", "claude-sonnet-4" = "Claude Sonnet 4",
+  "claude-sonnet-4-6" = "Claude Sonnet 4.6", "gemini-2.0-flash-lite" = "Gemini 2.0",
   "gemini-2.5-flash-lite" = "Gemini 2.5", "gemini-3.1-flash-lite-preview" = "Gemini 3.1",
   "gpt-4o" = "GPT-4o", "gpt-5" = "GPT-5", "gpt-5-4" = "GPT-5.4",
-  "gpt-5.1" = "GPT-5.1", "gpt-5.4-mini" = "GPT-5.4 mini", "gpt-5.4-nano" = "GPT-5.4 nano",
-  "grok-2-vision" = "Grok 2", "grok-4-1" = "Grok 4.1", "grok-4.3" = "Grok 4.3"
+  "gpt-5.1" = "GPT-5.1", "gpt-5.4-mini" = "GPT-5.4-mini", "gpt-5.4-nano" = "GPT-5.4-nano",
+  "grok-2-vision" = "Grok 2-Vision", "grok-4-1" = "Grok 4.1", "grok-4.3" = "Grok 4.3"
 )
 
 get_vendor <- function(model) {
@@ -191,7 +191,10 @@ write_csv(mds_df, file.path(out_dir, "mds_nonmetric_coordinates.csv"))
 
 ggplot(mds_df, aes(Dim1, Dim2, label = Model_short)) +
   geom_point(aes(shape = Company), size = 3) +
-  geom_text(vjust = -0.7, size = 3.3) +
+  { if (requireNamespace("ggrepel", quietly = TRUE))
+      ggrepel::geom_text_repel(size = 3.3, seed = 1, min.segment.length = Inf,
+                               box.padding = 0.35, max.overlaps = Inf)
+    else geom_text(vjust = -0.7, size = 3.3) } +
   labs(x = "MDS dimension 1", y = "MDS dimension 2", shape = "Company") +
   coord_cartesian(xlim = range(mds_df$Dim1) + c(-0.03, 0.03),
                   ylim = range(mds_df$Dim2) + c(-0.03, 0.03)) +
